@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC
+	"-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+	"http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+	
+	<hibernate-configuration>
+	<session-factory>
+	<property name="hibernate.connection.driverclassname">com.mysql.cj.jdbc.Driver</property>
+	<property name="hibernate.connection.url">jdbc:mysql://localhost:3306/hibernate </property>
+	<property name="hibernate.connection.username">root</property>
+	<property name="hibernate.connection.password">Rushi@528</property>
+	<property name="show_sql">true</property> <!--when hibernate process internally it will itself generate query, that query should  show on console so we can confirm that it is correct or getting what we want   -->
+	<property name="hibernate.dialect">org.hibernate.dialect.MySQLDialect</property><!--there are multiple variations of sql language how hibernate should that in which variation did he convert the query thats why we provided this property (dialect means multiple variations of language ) -->
+	<property name="hibernate.hbm2ddl.auto">update</property>
+	<mapping class="com.rushi.demo.Students"></mapping>
+	</session-factory>
+	</hibernate-configuration>
+    
+    
